@@ -1,0 +1,1368 @@
+{
+  "schema_version": "1.0",
+  "project": "USAnnual.report",
+  "generated": "2026-12-15",
+  "timezone_note": "All dates are calendar dates; verified on 2026-12-15 (America/Los_Angeles).",
+  "entry_count": 18,
+  "categories": [
+    "budget-fiscal",
+    "economic",
+    "social-insurance",
+    "performance-accountability",
+    "oversight-audit",
+    "national-security",
+    "monetary-financial"
+  ],
+  "conventions": {
+    "unverified": "The literal string 'unverified' marks a value that could not be confirmed on an official source. Never guessed.",
+    "dates": "ISO 8601 where a day is known; otherwise a descriptive string.",
+    "url_status": "Each URL carries a status: curl HTTP status, or 'WebFetch content retrieved' where curl got 403/406, or 'unverified'."
+  },
+  "entries": [
+    {
+      "id": "presidents-budget",
+      "name": "Budget of the United States Government (President's Budget)",
+      "category": "budget-fiscal",
+      "frequency": "annual",
+      "typical_release_months": [
+        2,
+        4
+      ],
+      "typical_release_months_basis": "2 = statutory deadline month (first Monday in Feb); 4 = month of the FY2027 edition actually released. Multi-year history not checked.",
+      "publisher": {
+        "agency": "Executive Office of the President",
+        "office": "Office of Management and Budget (OMB)"
+      },
+      "legal_basis": {
+        "citation": "31 U.S.C. 1105(a)",
+        "summary": "President submits a budget for the following fiscal year on or after the first Monday in January but not later than the first Monday in February."
+      },
+      "due": {
+        "rule": "Not later than the first Monday in February",
+        "next_due": "2027-02-01 (FY2028 budget; computed from rule)",
+        "statutory": true
+      },
+      "latest_edition": {
+        "label": "Fiscal Year 2027",
+        "period": "FY2027",
+        "release_date": "2026-04-03",
+        "release_date_note": "govinfo 'Date Issued' April 3, 2026; whitehouse.gov PDF Last-Modified 2026-04-03. This was about 2 months after the Feb 2, 2026 statutory deadline."
+      },
+      "landing_url": "https://www.whitehouse.gov/omb/information-resources/budget/",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/BUDGET-2027-BUD/pdf/BUDGET-2027-BUD.pdf",
+      "alt_urls": {
+        "whitehouse_pdf": "https://www.whitehouse.gov/wp-content/uploads/2026/04/budget_fy2027.pdf",
+        "govinfo_details": "https://www.govinfo.gov/app/details/BUDGET-2027-BUD"
+      },
+      "verification": [
+        {
+          "field": "legal_basis/due",
+          "source": "https://www.govinfo.gov/link/uscode/31/1105?link-type=html",
+          "note": "U.S. Code 2024 ed. text of 31 USC 1105(a) read."
+        },
+        {
+          "field": "latest_edition/release_date",
+          "source": "https://www.govinfo.gov/app/details/BUDGET-2027-BUD",
+          "note": "govinfo record: Date Issued April 3, 2026, PREX 2.8:2027."
+        },
+        {
+          "field": "landing_url/pdf",
+          "source": "https://www.whitehouse.gov/omb/information-resources/budget/",
+          "note": "OMB page lists the FY2027 President's Budget and links budget_fy2027.pdf; HTTP 200/206 checks."
+        }
+      ],
+      "unverified_fields": [],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://www.whitehouse.gov/omb/information-resources/budget/",
+          "status": "ok (curl 200, 2026-12-15)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://www.govinfo.gov/content/pkg/BUDGET-2027-BUD/pdf/BUDGET-2027-BUD.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "whitehouse_pdf",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/budget_fy2027.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "govinfo_details",
+          "url": "https://www.govinfo.gov/app/details/BUDGET-2027-BUD",
+          "status": "ok (curl 200, 2026-12-15)"
+        }
+      ]
+    },
+    {
+      "id": "mid-session-review",
+      "name": "Mid-Session Review (Supplemental Summary of the Budget)",
+      "category": "budget-fiscal",
+      "frequency": "annual",
+      "typical_release_months": [
+        7,
+        9
+      ],
+      "typical_release_months_basis": "7 = statutory deadline month (before July 16); 9 = month of FY2027 edition. Multi-year history not checked.",
+      "publisher": {
+        "agency": "Executive Office of the President",
+        "office": "Office of Management and Budget (OMB)"
+      },
+      "legal_basis": {
+        "citation": "31 U.S.C. 1106(a)",
+        "summary": "Before July 16 each year the President submits a supplemental summary of the budget for the current budget year."
+      },
+      "due": {
+        "rule": "Before July 16",
+        "next_due": "2027-07-15 (last day before July 16)",
+        "statutory": true
+      },
+      "latest_edition": {
+        "label": "Fiscal Year 2027 Mid-Session Review",
+        "period": "FY2027",
+        "release_date": "2026-09-04",
+        "release_date_note": "govinfo 'Date Issued' September 4, 2026 (about 7 weeks after the July 16 deadline)."
+      },
+      "landing_url": "https://www.whitehouse.gov/omb/information-resources/budget/mid-session-review/",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/BUDGET-2027-MSR/pdf/BUDGET-2027-MSR.pdf",
+      "alt_urls": {
+        "whitehouse_pdf": "https://www.whitehouse.gov/wp-content/uploads/2026/09/MSR_2027.pdf",
+        "govinfo_details": "https://www.govinfo.gov/app/details/BUDGET-2027-MSR"
+      },
+      "verification": [
+        {
+          "field": "legal_basis/due",
+          "source": "https://www.govinfo.gov/link/uscode/31/1106?link-type=html",
+          "note": "31 USC 1106(a) 'Before July 16 of each year...' read."
+        },
+        {
+          "field": "latest_edition",
+          "source": "https://www.govinfo.gov/app/details/BUDGET-2027-MSR",
+          "note": "govinfo record: Date Issued September 4, 2026."
+        },
+        {
+          "field": "landing_url",
+          "source": "https://www.whitehouse.gov/omb/information-resources/budget/mid-session-review/",
+          "note": "OMB MSR page links MSR_2027.pdf (path /2026/09/)."
+        }
+      ],
+      "unverified_fields": [],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://www.whitehouse.gov/omb/information-resources/budget/mid-session-review/",
+          "status": "ok (curl 200, 2026-12-15)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://www.govinfo.gov/content/pkg/BUDGET-2027-MSR/pdf/BUDGET-2027-MSR.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "whitehouse_pdf",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/09/MSR_2027.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "govinfo_details",
+          "url": "https://www.govinfo.gov/app/details/BUDGET-2027-MSR",
+          "status": "ok (WebFetch content retrieved 2026-12-15)"
+        }
+      ]
+    },
+    {
+      "id": "economic-report-of-the-president",
+      "name": "Economic Report of the President (with the Annual Report of the Council of Economic Advisers)",
+      "category": "economic",
+      "frequency": "annual",
+      "typical_release_months": [
+        2,
+        4
+      ],
+      "typical_release_months_basis": "Statute ties it to the budget (10 days after); 2026 edition released in April because the budget was released April 3. Multi-year history not checked.",
+      "publisher": {
+        "agency": "Executive Office of the President",
+        "office": "Council of Economic Advisers (CEA)"
+      },
+      "legal_basis": {
+        "citation": "15 U.S.C. 1022(a); CEA annual report under 15 U.S.C. 1023(c)",
+        "summary": "President transmits the Economic Report to Congress not later than 10 days after submission of the budget under 31 USC 1105(a), together with the CEA annual report."
+      },
+      "due": {
+        "rule": "Not later than 10 days after the President's Budget is submitted",
+        "next_due": "10 days after the FY2028 budget is submitted (due-date of budget: 2027-02-01)",
+        "statutory": true
+      },
+      "latest_edition": {
+        "label": "2026 Economic Report of the President",
+        "period": "Calendar year 2026 edition",
+        "release_date": "2026-04-13",
+        "release_date_note": "whitehouse.gov release 'April 13, 2026' (exactly 10 days after the April 3 budget). govinfo copy PDF Last-Modified 2026-05-05."
+      },
+      "landing_url": "https://www.whitehouse.gov/releases/2026/04/2026-economic-report-of-the-president-released/",
+      "pdf_url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/2026-Economic-Report-of-the-President.pdf",
+      "alt_urls": {
+        "govinfo_pdf": "https://www.govinfo.gov/content/pkg/ERP-2026/pdf/ERP-2026.pdf",
+        "govinfo_collection": "https://www.govinfo.gov/app/collection/erp/2026"
+      },
+      "verification": [
+        {
+          "field": "legal_basis/due",
+          "source": "https://www.govinfo.gov/link/uscode/15/1022?link-type=html",
+          "note": "15 USC 1022(a) text read ('not later than 10 days after the submission of the budget'). 15 USC 1023(c) is cited inside that text."
+        },
+        {
+          "field": "latest_edition",
+          "source": "https://www.whitehouse.gov/releases/2026/04/2026-economic-report-of-the-president-released/",
+          "note": "CEA release dated April 13, 2026 with Download link to PDF."
+        },
+        {
+          "field": "pdf_url",
+          "source": "https://www.whitehouse.gov/wp-content/uploads/2026/04/2026-Economic-Report-of-the-President.pdf",
+          "note": "HTTP 206 application/pdf."
+        }
+      ],
+      "unverified_fields": [],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://www.whitehouse.gov/releases/2026/04/2026-economic-report-of-the-president-released/",
+          "status": "ok (curl 200, 2026-12-15)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/2026-Economic-Report-of-the-President.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "govinfo_pdf",
+          "url": "https://www.govinfo.gov/content/pkg/ERP-2026/pdf/ERP-2026.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "govinfo_collection",
+          "url": "https://www.govinfo.gov/app/collection/erp/2026",
+          "status": "ok (curl 206, 2026-12-15)"
+        }
+      ]
+    },
+    {
+      "id": "financial-report-us-government",
+      "name": "Financial Report of the United States Government",
+      "category": "budget-fiscal",
+      "frequency": "annual",
+      "typical_release_months": [
+        3
+      ],
+      "typical_release_months_basis": "Statutory deadline month (March 31). FY2025 edition released in March 2026. Multi-year history not checked.",
+      "publisher": {
+        "agency": "Department of the Treasury",
+        "office": "Bureau of the Fiscal Service (in coordination with OMB)"
+      },
+      "legal_basis": {
+        "citation": "31 U.S.C. 331(e)(1)",
+        "summary": "Treasury, in coordination with OMB, prepares and submits an audited financial statement of the executive branch for the preceding fiscal year to the President and Congress."
+      },
+      "due": {
+        "rule": "Not later than March 31 following the fiscal year",
+        "next_due": "2027-03-31 (FY2026 report)",
+        "statutory": true
+      },
+      "latest_edition": {
+        "label": "Fiscal Year 2025 Financial Report",
+        "period": "FY2025 (ended 2025-09-30)",
+        "release_date": "2026-03-19",
+        "release_date_note": "GAO-26-108073 published/publicly released March 19, 2026 alongside the report; Treasury's PDF file is named '...3-19-2025(Final)' (sic) and has Last-Modified 2026-03-30. Treasury's own announcement date not separately found."
+      },
+      "landing_url": "https://fiscal.treasury.gov/accounting/us-financial-report/",
+      "pdf_url": "https://fiscal.treasury.gov/system/files/2026-03/FY-2025-Financial-Report-3-19-2025(Final).pdf",
+      "alt_urls": {
+        "current_report_page": "https://fiscal.treasury.gov/accounting/us-financial-report/2025-report"
+      },
+      "verification": [
+        {
+          "field": "legal_basis/due",
+          "source": "https://www.govinfo.gov/link/uscode/31/331?link-type=html",
+          "note": "31 USC 331(e)(1) text read ('Not later than March 31 of 1998 and each year thereafter')."
+        },
+        {
+          "field": "latest_edition",
+          "source": "https://www.gao.gov/products/gao-26-108073",
+          "note": "GAO page: Published Mar 19, 2026, covering FY2025 and FY2024 consolidated statements."
+        },
+        {
+          "field": "landing/pdf",
+          "source": "https://fiscal.treasury.gov/reports-statements/financial-report/",
+          "note": "Page features '2025 Financial Report' and links the PDF; GAO opinion disclaimed (per Treasury 2025-report page)."
+        }
+      ],
+      "unverified_fields": [],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://fiscal.treasury.gov/accounting/us-financial-report/",
+          "status": "ok (curl 200, 2026-12-15)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://fiscal.treasury.gov/system/files/2026-03/FY-2025-Financial-Report-3-19-2025(Final).pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "current_report_page",
+          "url": "https://fiscal.treasury.gov/accounting/us-financial-report/2025-report",
+          "status": "ok (curl 200, 2026-12-15)"
+        }
+      ]
+    },
+    {
+      "id": "combined-statement-receipts-outlays-balances",
+      "name": "Combined Statement of Receipts, Outlays, and Balances of the United States Government",
+      "category": "budget-fiscal",
+      "frequency": "annual",
+      "typical_release_months": [
+        1
+      ],
+      "typical_release_months_basis": "Statutory timing is the first day of each regular session of Congress (January). No release history verified.",
+      "publisher": {
+        "agency": "Department of the Treasury",
+        "office": "Bureau of the Fiscal Service"
+      },
+      "legal_basis": {
+        "citation": "31 U.S.C. 331(c)",
+        "summary": "On the first day of each regular session of Congress the Secretary of the Treasury submits a report for the prior fiscal year on public receipts and expenditures."
+      },
+      "due": {
+        "rule": "First day of each regular session of Congress",
+        "next_due": "First day of the next regular session (January 2027; exact date not verified)",
+        "statutory": true
+      },
+      "latest_edition": {
+        "label": "Fiscal Year 2025 Combined Statement",
+        "period": "FY2025",
+        "release_date": "unverified",
+        "release_date_note": "Release date unverified. Complete-report PDF has Last-Modified 2026-02-12; page 'Current Report' does not state a release date."
+      },
+      "landing_url": "https://fiscal.treasury.gov/accounting/combined-statement-of-receipts/current",
+      "pdf_url": "https://fiscal.treasury.gov/system/files/files/reports-statements/combined-statement/cs2025/2025-cs-final.pdf",
+      "alt_urls": {},
+      "verification": [
+        {
+          "field": "legal_basis/due",
+          "source": "https://www.govinfo.gov/link/uscode/31/331?link-type=html",
+          "note": "31 USC 331(c) text read."
+        },
+        {
+          "field": "latest_edition/pdf",
+          "source": "https://fiscal.treasury.gov/accounting/combined-statement-of-receipts/current",
+          "note": "Page headed '2025 Combined Statement' links the complete PDF."
+        }
+      ],
+      "unverified_fields": [
+        "latest_edition.release_date"
+      ],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://fiscal.treasury.gov/accounting/combined-statement-of-receipts/current",
+          "status": "ok (curl 200, 2026-12-15)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://fiscal.treasury.gov/system/files/files/reports-statements/combined-statement/cs2025/2025-cs-final.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        }
+      ]
+    },
+    {
+      "id": "gao-audit-consolidated-financial-statements",
+      "name": "GAO Financial Audit: Consolidated Financial Statements of the U.S. Government (Auditor's Report)",
+      "category": "oversight-audit",
+      "frequency": "annual",
+      "typical_release_months": [
+        3
+      ],
+      "typical_release_months_basis": "Issued with the Financial Report (due March 31). FY2025 report March 2026. Multi-year history not checked.",
+      "publisher": {
+        "agency": "Government Accountability Office (GAO)",
+        "office": "Financial Management and Assurance team (report GAO-26-108073)"
+      },
+      "legal_basis": {
+        "citation": "31 U.S.C. 331(e)(2)",
+        "summary": "The Comptroller General audits the Treasury/OMB financial statement of the U.S. Government required by 331(e)(1)."
+      },
+      "due": {
+        "rule": "No separate statutory date; issued with the Financial Report (statutory deadline March 31)",
+        "next_due": "About 2027-03-31 with the FY2026 Financial Report (not separately mandated)",
+        "statutory": false
+      },
+      "latest_edition": {
+        "label": "GAO-26-108073: FY 2025 and FY 2024 Consolidated Financial Statements of the U.S. Government",
+        "period": "FY2025",
+        "release_date": "2026-03-19",
+        "release_date_note": "GAO page: Published Mar 19, 2026; Publicly Released Mar 19, 2026. GAO again could not give an opinion (disclaimer of opinion, per Treasury's page)."
+      },
+      "landing_url": "https://www.gao.gov/products/gao-26-108073",
+      "pdf_url": "https://www.gao.gov/assets/gao-26-108073.pdf",
+      "alt_urls": {},
+      "verification": [
+        {
+          "field": "legal_basis",
+          "source": "https://www.govinfo.gov/link/uscode/31/331?link-type=html",
+          "note": "31 USC 331(e)(2) text read."
+        },
+        {
+          "field": "latest_edition",
+          "source": "https://www.gao.gov/products/gao-26-108073",
+          "note": "GAO product page read via WebFetch (curl got 403)."
+        },
+        {
+          "field": "pdf",
+          "source": "https://www.gao.gov/assets/gao-26-108073.pdf",
+          "note": "PDF text read via WebFetch; letter dated March 19, 2026."
+        }
+      ],
+      "unverified_fields": [],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://www.gao.gov/products/gao-26-108073",
+          "status": "ok (WebFetch content retrieved 2026-12-15; curl returned 403)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://www.gao.gov/assets/gao-26-108073.pdf",
+          "status": "ok (WebFetch content retrieved 2026-12-15; curl returned 403)"
+        }
+      ]
+    },
+    {
+      "id": "social-security-trustees-report",
+      "name": "Annual Report of the Board of Trustees of the Federal Old-Age and Survivors Insurance and Federal Disability Insurance Trust Funds (Social Security Trustees Report)",
+      "category": "social-insurance",
+      "frequency": "annual",
+      "typical_release_months": [
+        4,
+        6
+      ],
+      "typical_release_months_basis": "4 = statutory deadline month (April 1); 6 = month of the 2026 edition. Multi-year history not checked.",
+      "publisher": {
+        "agency": "Social Security Administration (SSA)",
+        "office": "Board of Trustees; prepared by the Office of the Chief Actuary"
+      },
+      "legal_basis": {
+        "citation": "42 U.S.C. 401(c)(2)",
+        "summary": "The Board of Trustees reports to Congress not later than the first day of April each year on trust fund operations and projected status."
+      },
+      "due": {
+        "rule": "Not later than April 1",
+        "next_due": "2027-04-01",
+        "statutory": true
+      },
+      "latest_edition": {
+        "label": "2026 Trustees Report (86th report)",
+        "period": "Calendar year 2026",
+        "release_date": "2026-06-09",
+        "release_date_note": "Letter of transmittal dated June 9, 2026; SSA advocates notice dated June 9, 2026. About 10 weeks after the April 1 deadline."
+      },
+      "landing_url": "https://www.ssa.gov/oact/TR/2026/",
+      "pdf_url": "https://www.ssa.gov/oact/TR/2026/tr2026.pdf",
+      "alt_urls": {},
+      "verification": [
+        {
+          "field": "legal_basis/due",
+          "source": "https://www.govinfo.gov/link/uscode/42/401?link-type=html",
+          "note": "42 USC 401(c)(2) text read ('not later than the first day of April of each year')."
+        },
+        {
+          "field": "latest_edition",
+          "source": "https://www.ssa.gov/oact/TR/2026/tr2026.pdf",
+          "note": "Transmittal letter dated June 9, 2026, '86th such report'; read via WebFetch."
+        },
+        {
+          "field": "release_date",
+          "source": "https://www.ssa.gov/news/en/advocates/2026-06-09.html",
+          "note": "SSA notice 'The 2026 Trustees Report is Available', June 9, 2026."
+        }
+      ],
+      "unverified_fields": [],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://www.ssa.gov/oact/TR/2026/",
+          "status": "ok (WebFetch content retrieved 2026-12-15; curl returned 403)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://www.ssa.gov/oact/TR/2026/tr2026.pdf",
+          "status": "ok (WebFetch content retrieved 2026-12-15; curl returned 403)"
+        }
+      ]
+    },
+    {
+      "id": "medicare-trustees-report",
+      "name": "Annual Report of the Boards of Trustees of the Federal Hospital Insurance and Federal Supplementary Medical Insurance Trust Funds (Medicare Trustees Report)",
+      "category": "social-insurance",
+      "frequency": "annual",
+      "typical_release_months": [
+        4,
+        6
+      ],
+      "typical_release_months_basis": "4 = statutory deadline month (April 1); 6 = month of the 2026 edition. Multi-year history not checked.",
+      "publisher": {
+        "agency": "Centers for Medicare & Medicaid Services (CMS), HHS",
+        "office": "Boards of Trustees; prepared by the CMS Office of the Actuary"
+      },
+      "legal_basis": {
+        "citation": "42 U.S.C. 1395i(b)(2) (HI Trust Fund) and 42 U.S.C. 1395t(b)(2) (SMI Trust Fund)",
+        "summary": "Each Board of Trustees reports to Congress not later than the first day of April each year."
+      },
+      "due": {
+        "rule": "Not later than April 1",
+        "next_due": "2027-04-01",
+        "statutory": true
+      },
+      "latest_edition": {
+        "label": "2026 Medicare Trustees Report",
+        "period": "Calendar year 2026",
+        "release_date": "2026-06-09",
+        "release_date_note": "CMS page: 'Boards of Trustees issued their most recent report on June 9, 2026'; transmittal letter dated June 9, 2026."
+      },
+      "landing_url": "https://www.cms.gov/data-research/statistics-trends-and-reports/trustees-report-trust-funds",
+      "pdf_url": "https://www.cms.gov/oact/tr/2026",
+      "alt_urls": {},
+      "verification": [
+        {
+          "field": "legal_basis/due",
+          "source": "https://www.govinfo.gov/link/uscode/42/1395i?link-type=html",
+          "note": "42 USC 1395i(b)(2) and 1395t(b)(2) texts read ('first day of April of each year')."
+        },
+        {
+          "field": "latest_edition",
+          "source": "https://www.cms.gov/data-research/statistics-trends-and-reports/trustees-report-trust-funds",
+          "note": "CMS page states report issued June 9, 2026."
+        },
+        {
+          "field": "pdf_url",
+          "source": "https://www.cms.gov/oact/tr/2026",
+          "note": "Serves a 2.8 MB PDF titled '2026 Annual Report of the Boards of Trustees ... Medicare'; letter dated June 9, 2026. URL is a redirect-style path, not a .pdf filename."
+        }
+      ],
+      "unverified_fields": [],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/trustees-report-trust-funds",
+          "status": "ok (curl 200, 2026-12-15)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://www.cms.gov/oact/tr/2026",
+          "status": "ok (curl 206, 2026-12-15)"
+        }
+      ]
+    },
+    {
+      "id": "ssi-annual-report",
+      "name": "Annual Report of the Supplemental Security Income Program (SSI Annual Report)",
+      "category": "social-insurance",
+      "frequency": "annual",
+      "typical_release_months": [
+        5,
+        7
+      ],
+      "typical_release_months_basis": "5 = statutory deadline month (May 30); 7 = month of the 2026 edition. Multi-year history not checked.",
+      "publisher": {
+        "agency": "Social Security Administration (SSA)",
+        "office": "Office of the Chief Actuary"
+      },
+      "legal_basis": {
+        "citation": "42 U.S.C. 1383f(a); section 231 of Pub. L. 104-193 (PRWORA)",
+        "summary": "Commissioner of Social Security delivers an annual report on the SSI program to the President and Congress not later than May 30 each year."
+      },
+      "due": {
+        "rule": "Not later than May 30",
+        "next_due": "2027-05-30",
+        "statutory": true
+      },
+      "latest_edition": {
+        "label": "2026 SSI Annual Report",
+        "period": "Calendar year 2026",
+        "release_date": "2026-07-24",
+        "release_date_note": "govinfo Publication Date July 24, 2026; transmittal letter dated July 22, 2026; SSA page says 'issued in July 2026'. About 8 weeks after the May 30 deadline."
+      },
+      "landing_url": "https://www.ssa.gov/oact/ssir/SSI26/",
+      "pdf_url": "https://www.ssa.gov/oact/ssir/SSI26/ssi2026.pdf",
+      "alt_urls": {
+        "govinfo_pdf": "https://www.govinfo.gov/content/pkg/CMR-SSA1-00202586/pdf/CMR-SSA1-00202586.pdf",
+        "govinfo_details": "https://www.govinfo.gov/app/details/CMR-SSA1-00202586"
+      },
+      "verification": [
+        {
+          "field": "legal_basis/due",
+          "source": "https://www.govinfo.gov/link/uscode/42/1383f?link-type=html",
+          "note": "42 USC 1383f(a): 'Not later than May 30 of each year...'."
+        },
+        {
+          "field": "latest_edition",
+          "source": "https://www.govinfo.gov/app/details/CMR-SSA1-00202586",
+          "note": "govinfo: 2026 SSI Annual Report, publication date July 24, 2026, legal authority 42 USC 1383f(a)."
+        },
+        {
+          "field": "landing/pdf",
+          "source": "https://www.ssa.gov/oact/ssir/SSI26/ssi2026.pdf",
+          "note": "Read via WebFetch; letter dated July 22, 2026."
+        }
+      ],
+      "unverified_fields": [],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://www.ssa.gov/oact/ssir/SSI26/",
+          "status": "ok (WebFetch content retrieved 2026-12-15; curl returned 403)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://www.ssa.gov/oact/ssir/SSI26/ssi2026.pdf",
+          "status": "ok (WebFetch content retrieved 2026-12-15; curl returned 403)"
+        },
+        {
+          "label": "govinfo_pdf",
+          "url": "https://www.govinfo.gov/content/pkg/CMR-SSA1-00202586/pdf/CMR-SSA1-00202586.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "govinfo_details",
+          "url": "https://www.govinfo.gov/app/details/CMR-SSA1-00202586",
+          "status": "ok (curl 200, 2026-12-15)"
+        }
+      ]
+    },
+    {
+      "id": "cbo-budget-and-economic-outlook",
+      "name": "The Budget and Economic Outlook (CBO)",
+      "category": "budget-fiscal",
+      "frequency": "annual",
+      "typical_release_months": [
+        1,
+        2
+      ],
+      "typical_release_months_basis": "2 = statutory deadline month (Feb 15); 2026 edition released Feb 2026. Multi-year history not checked.",
+      "publisher": {
+        "agency": "Congressional Budget Office (CBO)",
+        "office": "Budget Analysis and Macroeconomic Analysis divisions (not verified)"
+      },
+      "legal_basis": {
+        "citation": "2 U.S.C. 602(e)(1) (Congressional Budget Act of 1974, sec. 202(e)(1))",
+        "summary": "On or before February 15 each year CBO reports to the House and Senate Budget Committees on fiscal policy for the coming fiscal year; this is the vehicle for CBO's annual baseline."
+      },
+      "due": {
+        "rule": "On or before February 15",
+        "next_due": "2027-02-15",
+        "statutory": true
+      },
+      "latest_edition": {
+        "label": "The Budget and Economic Outlook: 2026 to 2036",
+        "period": "FY2026-2036",
+        "release_date": "2026-02-11",
+        "release_date_note": "govinfo Publication Date February 11, 2026 (CMR-Y10-00199317)."
+      },
+      "landing_url": "https://www.cbo.gov/publication/62105",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/CMR-Y10-00199317/pdf/CMR-Y10-00199317.pdf",
+      "alt_urls": {
+        "govinfo_details": "https://www.govinfo.gov/app/details/CMR-Y10-00199317",
+        "cbo_alt_page": "https://www.cbo.gov/publication/61882"
+      },
+      "verification": [
+        {
+          "field": "legal_basis/due",
+          "source": "https://www.govinfo.gov/link/uscode/2/602?link-type=html",
+          "note": "2 USC 602(e)(1): 'On or before February 15 of each year...'. Statute text does not itself say 'baseline'; the baseline link is CBO's long-standing practice."
+        },
+        {
+          "field": "latest_edition/pdf",
+          "source": "https://www.govinfo.gov/app/details/CMR-Y10-00199317",
+          "note": "govinfo congressionally mandated report record, publication date Feb 11, 2026; PDF HTTP 206."
+        },
+        {
+          "field": "landing_url",
+          "source": "https://www.cbo.gov/publication/62105",
+          "note": "Page appears in web-search index with title and date 2026-02-11, but fetches of cbo.gov returned 403 (curl) / timed out (WebFetch). Treat landing URL as unverified-resolving."
+        }
+      ],
+      "unverified_fields": [
+        "landing_url (resolution not confirmed)",
+        "publisher.office"
+      ],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://www.cbo.gov/publication/62105",
+          "status": "unverified (curl returned 403; WebFetch timed out/failed)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://www.govinfo.gov/content/pkg/CMR-Y10-00199317/pdf/CMR-Y10-00199317.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "govinfo_details",
+          "url": "https://www.govinfo.gov/app/details/CMR-Y10-00199317",
+          "status": "ok (curl 200, 2026-12-15)"
+        },
+        {
+          "label": "cbo_alt_page",
+          "url": "https://www.cbo.gov/publication/61882",
+          "status": "unverified (not fetched)"
+        }
+      ]
+    },
+    {
+      "id": "cbo-long-term-budget-outlook",
+      "name": "The Long-Term Budget Outlook (CBO)",
+      "category": "budget-fiscal",
+      "frequency": "annual (practice; no statute found)",
+      "typical_release_months": [
+        3
+      ],
+      "typical_release_months_basis": "Only the March 2025 edition was seen (search-index excerpt of cbo.gov page dated 2025-03-27). No statutory month found.",
+      "publisher": {
+        "agency": "Congressional Budget Office (CBO)",
+        "office": "unverified"
+      },
+      "legal_basis": {
+        "citation": "unverified",
+        "summary": "No specific statutory requirement for an annual long-term outlook was verified. CBO produces it under its general Congressional Budget Act duties (2 U.S.C. 601-602)."
+      },
+      "due": {
+        "rule": "unverified",
+        "next_due": "unverified",
+        "statutory": false
+      },
+      "latest_edition": {
+        "label": "The Long-Term Budget Outlook: 2025 to 2055 (latest edition confirmed on a cbo.gov page; a 2026 to 2056 edition is reported by third parties but not confirmed on .gov)",
+        "period": "2025-2055",
+        "release_date": "2025-03-27",
+        "release_date_note": "From a search-index excerpt of cbo.gov/publication/61270 dated 2025-03-27; page not directly fetchable. Third-party sites (CRFB 2026-03-02, Peterson Foundation) describe CBO long-term projections for 2026-2056 released around Feb 25 - Mar 2, 2026; no .gov confirmation found, so the 2026 edition is unverified."
+      },
+      "landing_url": "https://www.cbo.gov/publication/61270",
+      "pdf_url": "unverified",
+      "alt_urls": {},
+      "verification": [
+        {
+          "field": "latest_edition",
+          "source": "https://www.cbo.gov/publication/61270",
+          "note": "Seen only as search-index result; cbo.gov fetches returned 403 (curl) and timed out (WebFetch)."
+        }
+      ],
+      "unverified_fields": [
+        "legal_basis",
+        "due",
+        "publisher.office",
+        "latest_edition (2026 edition)",
+        "landing_url (resolution)",
+        "pdf_url"
+      ],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://www.cbo.gov/publication/61270",
+          "status": "unverified (curl returned 403; WebFetch timed out/failed)"
+        }
+      ]
+    },
+    {
+      "id": "inspector-general-semiannual-reports",
+      "name": "Inspector General Semiannual Reports to Congress",
+      "category": "oversight-audit",
+      "frequency": "semiannual (per Office of Inspector General)",
+      "typical_release_months": [
+        4,
+        5,
+        10,
+        11,
+        12
+      ],
+      "typical_release_months_basis": "Periods end Mar 31 and Sep 30; IG reports due to agency head Apr 30 and Oct 31; agency head transmits to Congress within 30 days. Examples show agency-specific actual dates (DOE May 29, 2026; State Dec 2026).",
+      "publisher": {
+        "agency": "Each federal Office of Inspector General (about 70+; count not verified)",
+        "office": "Aggregated at Oversight.gov (CIGIE)"
+      },
+      "legal_basis": {
+        "citation": "5 U.S.C. 405(b) and (c) (Inspector General Act of 1978, as recodified by Pub. L. 117-286)",
+        "summary": "Each IG prepares semiannual reports for the periods ending March 31 and September 30; furnishes them to the agency head by April 30 and October 31; the head transmits them to Congress within 30 days with a management report."
+      },
+      "due": {
+        "rule": "IG to agency head by April 30 and October 31; agency head to Congress within 30 days",
+        "next_due": "2027-04-30 (period ending 2027-03-31)",
+        "statutory": true
+      },
+      "latest_edition": {
+        "label": "Reporting period April 1 - September 30, 2026",
+        "period": "2026-04-01 to 2026-09-30",
+        "release_date": "unverified",
+        "release_date_note": "Varies by IG. Statutory deadline to agency heads was 2026-10-31. State OIG's edition lists 'December 2026' (no day); DOE OIG's prior-period report (to Mar 31, 2026) is dated May 29, 2026."
+      },
+      "landing_url": "https://www.oversight.gov/",
+      "pdf_url": "unverified",
+      "alt_urls": {},
+      "verification": [
+        {
+          "field": "legal_basis/due",
+          "source": "https://www.govinfo.gov/link/uscode/5/405?link-type=html",
+          "note": "5 USC 405(b) and (c) text read (2025 edition)."
+        },
+        {
+          "field": "example State OIG",
+          "source": "https://www.stateoig.gov/report-351",
+          "note": "Read via WebFetch: 'Semiannual Report to the Congress, April 1, 2026, to September 30, 2026', December 2026."
+        },
+        {
+          "field": "example DOE OIG",
+          "source": "https://www.energy.gov/ig/articles/semiannual-report-congress-period-ending-march-31-2026",
+          "note": "Dated May 29, 2026; PDF 206."
+        },
+        {
+          "field": "aggregator",
+          "source": "https://www.oversight.gov/",
+          "note": "Oversight.gov home read via WebFetch (curl got 406)."
+        }
+      ],
+      "unverified_fields": [
+        "pdf_url (no single PDF; per-agency)",
+        "latest_edition.release_date (varies)",
+        "number of OIGs"
+      ],
+      "examples": [
+        {
+          "agency": "Department of State and USAGM OIG",
+          "edition": "April 1 - September 30, 2026",
+          "release_date": "December 2026 (day unverified)",
+          "landing_url": "https://www.stateoig.gov/report-351",
+          "pdf_url": "unverified",
+          "note": "Landing read via WebFetch; PDF link not extracted."
+        },
+        {
+          "agency": "Department of Energy OIG",
+          "edition": "October 1, 2025 - March 31, 2026",
+          "release_date": "2026-05-29",
+          "landing_url": "https://www.energy.gov/ig/articles/semiannual-report-congress-period-ending-march-31-2026",
+          "pdf_url": "https://www.energy.gov/sites/default/files/2026-05/DOE%20OIG%20Semiannual%20Report%20to%20Congress%20for%20the%20period%20ending%20March%2031%2C%202026.pdf",
+          "note": "Period start date implied by the semiannual cycle; DOE's report to Sep 30, 2026 not verified."
+        }
+      ],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://www.oversight.gov/",
+          "status": "ok (WebFetch content retrieved 2026-12-15; curl returned 406)"
+        },
+        {
+          "label": "Department of State and USAGM OIG landing",
+          "url": "https://www.stateoig.gov/report-351",
+          "status": "ok (WebFetch content retrieved 2026-12-15; curl returned 403)"
+        },
+        {
+          "label": "Department of Energy OIG landing",
+          "url": "https://www.energy.gov/ig/articles/semiannual-report-congress-period-ending-march-31-2026",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "Department of Energy OIG pdf",
+          "url": "https://www.energy.gov/sites/default/files/2026-05/DOE%20OIG%20Semiannual%20Report%20to%20Congress%20for%20the%20period%20ending%20March%2031%2C%202026.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        }
+      ]
+    },
+    {
+      "id": "agency-financial-reports-par",
+      "name": "Agency Financial Reports (AFR) and Performance and Accountability Reports (PAR)",
+      "category": "performance-accountability",
+      "frequency": "annual (per agency)",
+      "typical_release_months": [
+        11
+      ],
+      "typical_release_months_basis": "OMB Circular A-136 sets final AFR/PAR due date; FY2026 date was November 16, 2026.",
+      "publisher": {
+        "agency": "Each CFO Act and other covered federal agency",
+        "office": "Agency Office of the Chief Financial Officer; requirements by OMB Office of Federal Financial Management"
+      },
+      "legal_basis": {
+        "citation": "31 U.S.C. 3515 (agency audited financial statements), 31 U.S.C. 3516 (Reports Consolidation Act of 2000), 31 U.S.C. 3521(e); OMB Circular A-136 'Financial Reporting Requirements' (revised May 29, 2026)",
+        "summary": "Covered agencies prepare audited financial statements (3515; statutory deadline Mar 1) and may consolidate required reports into an AFR or PAR (3516); OMB sets the actual due dates in Circular A-136."
+      },
+      "due": {
+        "rule": "A-136: final AFR/PAR due to OMB, Treasury, GAO and Congress and posted online by close of business Nov 16, 2026 (FY2026); draft due to OMB Oct 30, 2026. Statute 31 USC 3515(a) says March 1.",
+        "next_due": "FY2027 date set in the next A-136 revision (unverified; likely mid-November 2027)",
+        "statutory": false
+      },
+      "latest_edition": {
+        "label": "Fiscal Year 2026 AFRs/PARs",
+        "period": "FY2026 (ended 2026-09-30)",
+        "release_date": "2026-11-16 (OMB deadline; agency posting dates vary - see examples)",
+        "release_date_note": "Circular A-136 (May 29, 2026) states Nov 16, 2026 deadline."
+      },
+      "landing_url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/OMB-Circular-No.-A-136-2026.pdf",
+      "pdf_url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/OMB-Circular-No.-A-136-2026.pdf",
+      "alt_urls": {
+        "circulars_index": "https://www.whitehouse.gov/omb/information-resources/guidance/circulars/"
+      },
+      "verification": [
+        {
+          "field": "legal_basis",
+          "source": "https://www.govinfo.gov/link/uscode/31/3515?link-type=html",
+          "note": "31 USC 3515(a)(1) text read (March 1 of each year). 3516 and 3521(e) texts read."
+        },
+        {
+          "field": "due date",
+          "source": "https://www.whitehouse.gov/wp-content/uploads/2026/05/OMB-Circular-No.-A-136-2026.pdf",
+          "note": "Circular text (downloaded, pdftotext): draft Oct 30, 2026; final Nov 16, 2026; circular dated May 29, 2026; says AFR/PAR consolidation under 31 USC 3516."
+        }
+      ],
+      "unverified_fields": [
+        "next_due"
+      ],
+      "examples": [
+        {
+          "agency": "Department of the Treasury",
+          "edition": "FY2026 AFR",
+          "release_date": "unverified",
+          "landing_url": "https://home.treasury.gov/about/budget-financial-reporting-planning-and-performance/agency-financial-report",
+          "pdf_url": "https://home.treasury.gov/system/files/266/Treasury-FY-2026-AFR.pdf",
+          "note": "Landing lists 'FY 2026 Agency Financial Report' as latest. PDF Last-Modified 2026-12-02; search index date 2026-11-16; exact release date unverified."
+        },
+        {
+          "agency": "Department of Veterans Affairs",
+          "edition": "FY2026 AFR",
+          "release_date": "2026-11-16",
+          "landing_url": "https://department.va.gov/administrations-and-offices/management/finance/agency-financial-report/",
+          "pdf_url": "https://department.va.gov/wp-content/uploads/2026/11/2026-Department-of-Veterans-Affairs-FY-Agency-Financial-Report-AFR-Web.pdf",
+          "note": "VA page stamped 2026-11-16; PDF Last-Modified 2026-11-30."
+        },
+        {
+          "agency": "Department of Transportation",
+          "edition": "FY2026 AFR",
+          "release_date": "2026-11-16",
+          "landing_url": "https://www.transportation.gov/mission/budget/dot-fy-2026-agency-financial-report",
+          "pdf_url": "https://www.transportation.gov/sites/dot.gov/files/2026-11/FY26_DOT_AFR_11.16.2026.pdf",
+          "note": "DOT page 'Last updated: Monday, November 16, 2026' and lists file DOT-AFR-FY26-2026.12.01.pdf. The PDF URL shown came from a search result and did not resolve for me (curl 403, WebFetch timeout): unverified."
+        }
+      ],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/OMB-Circular-No.-A-136-2026.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/OMB-Circular-No.-A-136-2026.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "circulars_index",
+          "url": "https://www.whitehouse.gov/omb/information-resources/guidance/circulars/",
+          "status": "ok (curl returned page content with A-11/A-136 links, 2026-12-15)"
+        },
+        {
+          "label": "Department of the Treasury landing",
+          "url": "https://home.treasury.gov/about/budget-financial-reporting-planning-and-performance/agency-financial-report",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "Department of the Treasury pdf",
+          "url": "https://home.treasury.gov/system/files/266/Treasury-FY-2026-AFR.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "Department of Veterans Affairs landing",
+          "url": "https://department.va.gov/administrations-and-offices/management/finance/agency-financial-report/",
+          "status": "ok (curl 200, 2026-12-15)"
+        },
+        {
+          "label": "Department of Veterans Affairs pdf",
+          "url": "https://department.va.gov/wp-content/uploads/2026/11/2026-Department-of-Veterans-Affairs-FY-Agency-Financial-Report-AFR-Web.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "Department of Transportation landing",
+          "url": "https://www.transportation.gov/mission/budget/dot-fy-2026-agency-financial-report",
+          "status": "ok (WebFetch content retrieved 2026-12-15; curl returned 403)"
+        },
+        {
+          "label": "Department of Transportation pdf",
+          "url": "https://www.transportation.gov/sites/dot.gov/files/2026-11/FY26_DOT_AFR_11.16.2026.pdf",
+          "status": "unverified (curl returned 403; WebFetch timed out/failed)"
+        }
+      ]
+    },
+    {
+      "id": "agency-performance-reports-apr",
+      "name": "Annual Performance Reports (Agency Performance Reports, APR)",
+      "category": "performance-accountability",
+      "frequency": "annual (per agency)",
+      "typical_release_months": [
+        2,
+        4
+      ],
+      "typical_release_months_basis": "GPRA: within 150 days of FY end (late Feb). Circular A-11 says APRs go to Congress every February with the APP and CBJ. FY2025 examples were posted in April 2026 (with the late budget).",
+      "publisher": {
+        "agency": "Each covered federal agency; published with Congressional Budget Justification; collected at Performance.gov",
+        "office": "Agency performance/strategic planning office; OMB Performance and Personnel Management"
+      },
+      "legal_basis": {
+        "citation": "31 U.S.C. 1116 (GPRA Modernization Act of 2010); OMB Circular A-11 Part 6 (Sec. 240 and Terms and Definitions)",
+        "summary": "Each agency posts an update comparing actual performance to goals not later than 150 days after the fiscal year ends. A-11 calls the product the 'Agency Performance Report' and says it is made available to Congress every February with the Annual Performance Plan and Congressional Budget Justification; some agencies include it in the PAR."
+      },
+      "due": {
+        "rule": "Not later than 150 days after fiscal year end (31 U.S.C. 1116(b)(1))",
+        "next_due": "2027-02-27 (150 days after 2026-09-30, computed) for FY2026 APRs",
+        "statutory": true
+      },
+      "latest_edition": {
+        "label": "Fiscal Year 2025 Annual Performance Reports (published with FY2027 Annual Performance Plans)",
+        "period": "FY2025",
+        "release_date": "2026-04 (agency dates vary: SEC Apr 3, 2026; FCC Apr 9, 2026)",
+        "release_date_note": "FY2025 APR statutory deadline was about 2026-02-27; examples published in early April 2026."
+      },
+      "landing_url": "https://www.performance.gov/",
+      "pdf_url": "https://www.whitehouse.gov/wp-content/uploads/2025/08/a11.pdf",
+      "alt_urls": {
+        "a11_note": "A-11 PDF at this URL, as fetched Dec 15, 2026, contains Transmittal Memorandum No. 100 dated November 6, 2026 although the path says /2025/08/."
+      },
+      "verification": [
+        {
+          "field": "legal_basis/due",
+          "source": "https://www.govinfo.gov/link/uscode/31/1116?link-type=html",
+          "note": "31 USC 1116(b)(1): 'not later than 150 days after the end of each fiscal year'."
+        },
+        {
+          "field": "A-11 language",
+          "source": "https://www.whitehouse.gov/wp-content/uploads/2025/08/a11.pdf",
+          "note": "Downloaded and read: APR defined as made available to Congress every February; Sec. 240 'What is the Agency Performance Report (APR)?'."
+        },
+        {
+          "field": "A-136 link",
+          "source": "https://www.whitehouse.gov/wp-content/uploads/2026/05/OMB-Circular-No.-A-136-2026.pdf",
+          "note": "PAR contains the APR required by 31 USC 1116."
+        }
+      ],
+      "unverified_fields": [
+        "pdf_url is the A-11 guidance PDF (no single report PDF exists)"
+      ],
+      "examples": [
+        {
+          "agency": "Securities and Exchange Commission",
+          "edition": "FY2027 CBJ and APP; FY2025 APR",
+          "release_date": "2026-04-03",
+          "landing_url": "https://www.sec.gov/reports/secfy27congbudgjust",
+          "pdf_url": "unverified",
+          "note": "Page read via WebFetch (curl 403)."
+        },
+        {
+          "agency": "Federal Communications Commission",
+          "edition": "FY2025 APR",
+          "release_date": "2026-04-09",
+          "landing_url": "https://www.fcc.gov/document/fy-2025-annual-performance-report",
+          "pdf_url": "unverified",
+          "note": "FCC page: Released On Apr 9, 2026 (curl 200)."
+        },
+        {
+          "agency": "U.S. Department of Agriculture",
+          "edition": "FY2027 APP / FY2025 APR",
+          "release_date": "unverified",
+          "landing_url": "https://www.usda.gov/about-usda/general-information/our-performance",
+          "pdf_url": "https://www.usda.gov/sites/default/files/documents/fy27-app-fy25-apr.pdf",
+          "note": "PDF content read via WebFetch; release date not stated in what was read. Landing page read via WebFetch."
+        }
+      ],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://www.performance.gov/",
+          "status": "ok (curl 200, 2026-12-15)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2025/08/a11.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "Securities and Exchange Commission landing",
+          "url": "https://www.sec.gov/reports/secfy27congbudgjust",
+          "status": "ok (WebFetch content retrieved 2026-12-15; curl returned n/a)"
+        },
+        {
+          "label": "Federal Communications Commission landing",
+          "url": "https://www.fcc.gov/document/fy-2025-annual-performance-report",
+          "status": "ok (WebFetch content retrieved 2026-12-15; curl returned n/a)"
+        },
+        {
+          "label": "U.S. Department of Agriculture landing",
+          "url": "https://www.usda.gov/about-usda/general-information/our-performance",
+          "status": "ok (WebFetch content retrieved 2026-12-15; curl returned 403)"
+        },
+        {
+          "label": "U.S. Department of Agriculture pdf",
+          "url": "https://www.usda.gov/sites/default/files/documents/fy27-app-fy25-apr.pdf",
+          "status": "ok (WebFetch content retrieved 2026-12-15; curl returned n/a)"
+        }
+      ]
+    },
+    {
+      "id": "national-security-strategy",
+      "name": "National Security Strategy of the United States of America",
+      "category": "national-security",
+      "frequency": "annual by statute; issued irregularly in practice",
+      "typical_release_months": [
+        2
+      ],
+      "typical_release_months_basis": "Statute ties it to the budget submission date (Feb). The 2025 edition appeared in December. Practice history not verified.",
+      "publisher": {
+        "agency": "Executive Office of the President",
+        "office": "National Security Council / the President"
+      },
+      "legal_basis": {
+        "citation": "50 U.S.C. 3043(a)",
+        "summary": "President transmits a national security strategy report to Congress each year, on the date the budget is submitted; a new President must transmit one within 150 days of taking office."
+      },
+      "due": {
+        "rule": "Same date as the President's Budget submission; within 150 days of a new President taking office",
+        "next_due": "With the FY2028 budget (statutory due date 2027-02-01)",
+        "statutory": true
+      },
+      "latest_edition": {
+        "label": "2025 National Security Strategy (document dated November 2025)",
+        "period": "2025",
+        "release_date": "2025-12-04",
+        "release_date_note": "whitehouse.gov PDF Last-Modified 2025-12-04 and cover says 'November 2025'. Press coverage dated Dec 4-5, 2025. No whitehouse.gov landing/announcement page found, so the exact release date is only inferred from the file header."
+      },
+      "landing_url": "unverified",
+      "pdf_url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf",
+      "alt_urls": {},
+      "verification": [
+        {
+          "field": "legal_basis/due",
+          "source": "https://www.govinfo.gov/link/uscode/50/3043?link-type=html",
+          "note": "50 USC 3043(a)(1)-(3) text read."
+        },
+        {
+          "field": "pdf/latest_edition",
+          "source": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf",
+          "note": "Downloaded; cover 'National Security Strategy of the United States of America, November 2025'; Last-Modified header Dec 4, 2025."
+        }
+      ],
+      "unverified_fields": [
+        "landing_url",
+        "release_date (inferred from file header)"
+      ],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "pdf_url",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        }
+      ]
+    },
+    {
+      "id": "federal-reserve-annual-report",
+      "name": "Annual Report of the Board of Governors of the Federal Reserve System",
+      "category": "monetary-financial",
+      "frequency": "annual",
+      "typical_release_months": [],
+      "typical_release_months_basis": "No statutory date; release-month history not verified.",
+      "publisher": {
+        "agency": "Board of Governors of the Federal Reserve System",
+        "office": "Board of Governors"
+      },
+      "legal_basis": {
+        "citation": "12 U.S.C. 247 (Federal Reserve Act sec. 10)",
+        "summary": "The Board annually makes a full report of its operations to the Speaker of the House of Representatives."
+      },
+      "due": {
+        "rule": "Annual; no statutory date found in 12 USC 247",
+        "next_due": "unverified",
+        "statutory": false
+      },
+      "latest_edition": {
+        "label": "2025 Annual Report (112th)",
+        "period": "Calendar year 2025",
+        "release_date": "unverified",
+        "release_date_note": "PDF metadata: created 2026-11-16, modified 2026-11-19; HTTP Last-Modified 2026-11-20. The page lists only a PDF for 2025 (earlier years list HTML+PDF). The exact release date is not stated on the page, so unverified. A November release is later than I expected."
+      },
+      "landing_url": "https://www.federalreserve.gov/publications/annual-report.htm",
+      "pdf_url": "https://www.federalreserve.gov/publications/files/2025-annual-report.pdf",
+      "alt_urls": {},
+      "verification": [
+        {
+          "field": "legal_basis",
+          "source": "https://www.govinfo.gov/link/uscode/12/247?link-type=html",
+          "note": "12 USC 247 text read."
+        },
+        {
+          "field": "latest_edition/pdf",
+          "source": "https://www.federalreserve.gov/publications/annual-report.htm",
+          "note": "Page lists 2025 PDF; PDF cover: 'Annual Report of the Board of Governors... 2025', '112th'."
+        }
+      ],
+      "unverified_fields": [
+        "latest_edition.release_date",
+        "due date window"
+      ],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://www.federalreserve.gov/publications/annual-report.htm",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://www.federalreserve.gov/publications/files/2025-annual-report.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        }
+      ]
+    },
+    {
+      "id": "federal-reserve-monetary-policy-report",
+      "name": "Monetary Policy Report (Federal Reserve)",
+      "category": "monetary-financial",
+      "frequency": "semiannual",
+      "typical_release_months": [
+        2,
+        7
+      ],
+      "typical_release_months_basis": "Listed editions: 2025 Feb and Jun; 2024 Mar and Jul; 2026 Jul (the only 2026 edition listed as of Dec 15, 2026). Statute sets semiannual Chairman hearings on or about Feb 20 / Jul 20.",
+      "publisher": {
+        "agency": "Board of Governors of the Federal Reserve System",
+        "office": "Board of Governors (submitted with Chairman's testimony)"
+      },
+      "legal_basis": {
+        "citation": "12 U.S.C. 225b(a)-(b) (Full Employment and Balanced Growth Act of 1978, as amended)",
+        "summary": "The Chairman appears semiannually before the House and Senate banking committees, and the Board submits a written report on monetary policy and economic developments."
+      },
+      "due": {
+        "rule": "Semiannual hearings 'on or about' Feb 20 and Jul 20 (House Feb in even years/Jul in odd years; Senate the reverse)",
+        "next_due": "Senate hearing on or about 2027-02-20; House on or about 2027-07-20",
+        "statutory": true
+      },
+      "latest_edition": {
+        "label": "July 2026 Monetary Policy Report",
+        "period": "2026 (mid-year)",
+        "release_date": "2026-07-10",
+        "release_date_note": "PDF file named 20260710_mprfullreport.pdf, Last-Modified 2026-07-10; Chairman testimony link dated 2026-07-14. The 2026 listing shows only a July edition (no Feb/Mar 2026 edition listed)."
+      },
+      "landing_url": "https://www.federalreserve.gov/monetarypolicy/publications/mpr_default.htm",
+      "pdf_url": "https://www.federalreserve.gov/monetarypolicy/files/20260710_mprfullreport.pdf",
+      "alt_urls": {},
+      "verification": [
+        {
+          "field": "legal_basis/due",
+          "source": "https://www.govinfo.gov/link/uscode/12/225b?link-type=html",
+          "note": "12 USC 225b(a)(2) schedule text read."
+        },
+        {
+          "field": "latest_edition",
+          "source": "https://www.federalreserve.gov/monetarypolicy/publications/mpr_default.htm",
+          "note": "Page lists 2026: July only; says the report is submitted semiannually."
+        }
+      ],
+      "unverified_fields": [
+        "whether a Feb/Mar 2026 edition exists (not listed)"
+      ],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://www.federalreserve.gov/monetarypolicy/publications/mpr_default.htm",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/20260710_mprfullreport.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        }
+      ]
+    },
+    {
+      "id": "fsoc-annual-report",
+      "name": "Financial Stability Oversight Council Annual Report",
+      "category": "monetary-financial",
+      "frequency": "annual",
+      "typical_release_months": [
+        12
+      ],
+      "typical_release_months_basis": "Only the 2026 edition (Dec 10, 2026) is verified; no statutory month.",
+      "publisher": {
+        "agency": "Department of the Treasury",
+        "office": "Financial Stability Oversight Council (Treasury is the Council's chair)"
+      },
+      "legal_basis": {
+        "citation": "12 U.S.C. 5322(a)(2)(N) (Dodd-Frank Act sec. 112(a)(2)(N))",
+        "summary": "The Council annually reports to and testifies before Congress on its activities, significant market and regulatory developments, emerging threats and recommendations."
+      },
+      "due": {
+        "rule": "Annual; no statutory date in 5322(a)(2)(N)",
+        "next_due": "unverified",
+        "statutory": false
+      },
+      "latest_edition": {
+        "label": "FSOC 2026 Annual Report",
+        "period": "Calendar year 2026",
+        "release_date": "2026-12-10",
+        "release_date_note": "Treasury press release dated December 10, 2026: Council voted unanimously to approve its 2026 annual report; PDF Last-Modified 2026-12-10."
+      },
+      "landing_url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc/studies-and-reports/annual-reports",
+      "pdf_url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf",
+      "alt_urls": {
+        "press_release": "https://home.treasury.gov/news/press-releases/sb0710"
+      },
+      "verification": [
+        {
+          "field": "legal_basis",
+          "source": "https://www.govinfo.gov/link/uscode/12/5322?link-type=html",
+          "note": "12 USC 5322(a)(2)(N) text read."
+        },
+        {
+          "field": "latest_edition",
+          "source": "https://home.treasury.gov/news/press-releases/sb0710",
+          "note": "Press release dated December 10, 2026."
+        }
+      ],
+      "unverified_fields": [
+        "due date window"
+      ],
+      "examples": [],
+      "url_checks": [
+        {
+          "label": "landing_url",
+          "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc/studies-and-reports/annual-reports",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "pdf_url",
+          "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf",
+          "status": "ok (curl 206, 2026-12-15)"
+        },
+        {
+          "label": "press_release",
+          "url": "https://home.treasury.gov/news/press-releases/sb0710",
+          "status": "ok (curl 206, 2026-12-15)"
+        }
+      ]
+    }
+  ]
+}

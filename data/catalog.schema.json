@@ -1,0 +1,224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "USAnnual.report catalog",
+  "description": "Source of truth for the USAnnual.report catalog. A value of the exact string \"unverified\" means that fact could not be confirmed on an official source and was not guessed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project",
+    "generated",
+    "timezone_note",
+    "entry_count",
+    "categories",
+    "conventions",
+    "entries"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "project": {
+      "const": "USAnnual.report"
+    },
+    "generated": {
+      "type": "string",
+      "format": "date",
+      "description": "Calendar date the catalog file was generated or last fully reviewed."
+    },
+    "timezone_note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "entry_count": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Must equal the number of objects in entries. The validator checks this."
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/slug"
+      }
+    },
+    "conventions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["unverified", "dates", "url_status"],
+      "properties": {
+        "unverified": { "type": "string", "minLength": 1 },
+        "dates": { "type": "string", "minLength": 1 },
+        "url_status": { "type": "string", "minLength": 1 }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/entry" }
+    }
+  },
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "urlOrUnverified": {
+      "description": "An absolute https URL, or the exact string unverified.",
+      "oneOf": [
+        { "const": "unverified" },
+        {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      ]
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "category",
+        "frequency",
+        "typical_release_months",
+        "typical_release_months_basis",
+        "publisher",
+        "legal_basis",
+        "due",
+        "latest_edition",
+        "landing_url",
+        "pdf_url",
+        "alt_urls",
+        "verification",
+        "unverified_fields",
+        "examples",
+        "url_checks"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "name": { "$ref": "#/$defs/text" },
+        "category": { "$ref": "#/$defs/slug" },
+        "frequency": { "$ref": "#/$defs/text" },
+        "typical_release_months": {
+          "type": "array",
+          "uniqueItems": true,
+          "description": "Months (1-12) that combine the statutory due month and the month of the latest verified edition. Not a historical average. Empty when no month has been confirmed.",
+          "items": { "type": "integer", "minimum": 1, "maximum": 12 }
+        },
+        "typical_release_months_basis": { "$ref": "#/$defs/text" },
+        "publisher": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["agency", "office"],
+          "properties": {
+            "agency": { "$ref": "#/$defs/text" },
+            "office": { "$ref": "#/$defs/text" }
+          }
+        },
+        "legal_basis": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["citation", "summary"],
+          "properties": {
+            "citation": { "$ref": "#/$defs/text" },
+            "summary": { "$ref": "#/$defs/text" }
+          }
+        },
+        "due": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["rule", "next_due", "statutory"],
+          "properties": {
+            "rule": { "$ref": "#/$defs/text" },
+            "next_due": { "$ref": "#/$defs/text" },
+            "statutory": { "type": "boolean" }
+          }
+        },
+        "latest_edition": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["label", "period", "release_date", "release_date_note"],
+          "properties": {
+            "label": { "$ref": "#/$defs/text" },
+            "period": { "$ref": "#/$defs/text" },
+            "release_date": { "$ref": "#/$defs/text" },
+            "release_date_note": { "$ref": "#/$defs/text" }
+          }
+        },
+        "landing_url": { "$ref": "#/$defs/urlOrUnverified" },
+        "pdf_url": { "$ref": "#/$defs/urlOrUnverified" },
+        "alt_urls": {
+          "type": "object",
+          "description": "Extra official URLs, or short notes. A value that starts with http:// or https:// is treated as a URL and must be an https .gov link recorded in url_checks.",
+          "additionalProperties": { "$ref": "#/$defs/text" }
+        },
+        "verification": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["field", "source", "note"],
+            "properties": {
+              "field": { "$ref": "#/$defs/text" },
+              "source": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://",
+                "description": "Official source. The validator requires an https host ending in .gov, which includes govinfo.gov and congress.gov."
+              },
+              "note": { "$ref": "#/$defs/text" }
+            }
+          }
+        },
+        "unverified_fields": {
+          "type": "array",
+          "description": "Human-readable names of facts that could not be confirmed. Prefer a field path such as latest_edition.release_date, optionally followed by a parenthetical.",
+          "items": { "$ref": "#/$defs/text" }
+        },
+        "examples": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/example" }
+        },
+        "url_checks": {
+          "type": "array",
+          "description": "One check for every https URL on the entry, including examples and alt_urls.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["label", "url", "status"],
+            "properties": {
+              "label": { "$ref": "#/$defs/text" },
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              "status": { "$ref": "#/$defs/text" }
+            }
+          }
+        }
+      }
+    },
+    "example": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agency", "edition", "release_date", "landing_url", "pdf_url", "note"],
+      "properties": {
+        "agency": { "$ref": "#/$defs/text" },
+        "edition": { "$ref": "#/$defs/text" },
+        "release_date": { "$ref": "#/$defs/text" },
+        "landing_url": { "$ref": "#/$defs/urlOrUnverified" },
+        "pdf_url": { "$ref": "#/$defs/urlOrUnverified" },
+        "note": { "$ref": "#/$defs/text" }
+      }
+    }
+  }
+}
